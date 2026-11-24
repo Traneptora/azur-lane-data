@@ -707,6 +707,19 @@
             "dataJSON": "ships/by-id/10172/ship.json"
         },
         {
+            "DataDir": "ships/by-id/10181",
+            "Name": "Liliel Angel Paratroopers_Ririsa",
+            "ShipID": "10181",
+            "carrierJSON": "ships/by-id/10181/carrier.json",
+            "dataJSON": "ships/by-id/10181/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/10182",
+            "Name": "Miriella Angel Paratroopers_Mikari",
+            "ShipID": "10182",
+            "dataJSON": "ships/by-id/10182/ship.json"
+        },
+        {
             "DataDir": "ships/by-id/10990",
             "Name": "Elise",
             "ShipID": "10990",

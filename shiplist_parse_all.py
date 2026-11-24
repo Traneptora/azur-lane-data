@@ -32,6 +32,7 @@ for entry in cargolist:
     ship = entry["title"]
     shipID = ship["ShipID"]
     shipName = ship["Name"]
+    shipName = re.sub(r'/', '_', shipName)
     shipdir = "ships/by-id/" + shipID;
     os.makedirs(shipdir, mode=0o755, exist_ok=True)
     os.makedirs("ships/by-name/", mode=0o755, exist_ok=True)
