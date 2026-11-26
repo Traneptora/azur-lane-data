@@ -1055,6 +1055,20 @@
             "ShipID": "755",
             "battleshipJSON": "ships/by-id/755/battleship.json",
             "dataJSON": "ships/by-id/755/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/766",
+            "Name": "Sinop",
+            "ShipID": "766",
+            "battleshipJSON": "ships/by-id/766/battleship.json",
+            "dataJSON": "ships/by-id/766/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/767",
+            "Name": "Imperatritsa Mariya",
+            "ShipID": "767",
+            "battleshipJSON": "ships/by-id/767/battleship.json",
+            "dataJSON": "ships/by-id/767/ship.json"
         }
     ]
 }

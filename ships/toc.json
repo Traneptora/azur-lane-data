@@ -1186,6 +1186,12 @@
             "dataJSON": "ships/by-id/30066/ship.json"
         },
         {
+            "DataDir": "ships/by-id/30067",
+            "Name": "Kersaint META",
+            "ShipID": "30067",
+            "dataJSON": "ships/by-id/30067/ship.json"
+        },
+        {
             "DataDir": "ships/by-id/20001",
             "Name": "Neptune",
             "ShipID": "20001",
@@ -5719,6 +5725,26 @@
             "Name": "Selimiye",
             "ShipID": "764",
             "dataJSON": "ships/by-id/764/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/765",
+            "Name": "Molotov",
+            "ShipID": "765",
+            "dataJSON": "ships/by-id/765/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/766",
+            "Name": "Sinop",
+            "ShipID": "766",
+            "battleshipJSON": "ships/by-id/766/battleship.json",
+            "dataJSON": "ships/by-id/766/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/767",
+            "Name": "Imperatritsa Mariya",
+            "ShipID": "767",
+            "battleshipJSON": "ships/by-id/767/battleship.json",
+            "dataJSON": "ships/by-id/767/ship.json"
         }
     ]
 }
