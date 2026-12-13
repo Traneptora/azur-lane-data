@@ -1192,6 +1192,12 @@
             "dataJSON": "ships/by-id/30067/ship.json"
         },
         {
+            "DataDir": "ships/by-id/30068",
+            "Name": "Le Terrible META",
+            "ShipID": "30068",
+            "dataJSON": "ships/by-id/30068/ship.json"
+        },
+        {
             "DataDir": "ships/by-id/20001",
             "Name": "Neptune",
             "ShipID": "20001",
