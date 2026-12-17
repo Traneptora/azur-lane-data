@@ -1198,6 +1198,13 @@
             "dataJSON": "ships/by-id/30068/ship.json"
         },
         {
+            "DataDir": "ships/by-id/30069",
+            "Name": "Clemenceau META",
+            "ShipID": "30069",
+            "battleshipJSON": "ships/by-id/30069/battleship.json",
+            "dataJSON": "ships/by-id/30069/ship.json"
+        },
+        {
             "DataDir": "ships/by-id/20001",
             "Name": "Neptune",
             "ShipID": "20001",
@@ -5751,6 +5758,37 @@
             "ShipID": "767",
             "battleshipJSON": "ships/by-id/767/battleship.json",
             "dataJSON": "ships/by-id/767/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/769",
+            "Name": "Normandie",
+            "ShipID": "769",
+            "battleshipJSON": "ships/by-id/769/battleship.json",
+            "dataJSON": "ships/by-id/769/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/770",
+            "Name": "Le Fantasque",
+            "ShipID": "770",
+            "dataJSON": "ships/by-id/770/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/771",
+            "Name": "Georges Leygues",
+            "ShipID": "771",
+            "dataJSON": "ships/by-id/771/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/772",
+            "Name": "Cassard",
+            "ShipID": "772",
+            "dataJSON": "ships/by-id/772/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/773",
+            "Name": "Chevalier Paul",
+            "ShipID": "773",
+            "dataJSON": "ships/by-id/773/ship.json"
         }
     ]
 }

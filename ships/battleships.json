@@ -268,6 +268,13 @@
             "dataJSON": "ships/by-id/30057/ship.json"
         },
         {
+            "DataDir": "ships/by-id/30069",
+            "Name": "Clemenceau META",
+            "ShipID": "30069",
+            "battleshipJSON": "ships/by-id/30069/battleship.json",
+            "dataJSON": "ships/by-id/30069/ship.json"
+        },
+        {
             "DataDir": "ships/by-id/20002",
             "Name": "Monarch",
             "ShipID": "20002",
@@ -1069,6 +1076,13 @@
             "ShipID": "767",
             "battleshipJSON": "ships/by-id/767/battleship.json",
             "dataJSON": "ships/by-id/767/ship.json"
+        },
+        {
+            "DataDir": "ships/by-id/769",
+            "Name": "Normandie",
+            "ShipID": "769",
+            "battleshipJSON": "ships/by-id/769/battleship.json",
+            "dataJSON": "ships/by-id/769/ship.json"
         }
     ]
 }
